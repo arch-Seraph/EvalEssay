@@ -78,7 +78,7 @@ export default function App() {
     <div className="app-shell">
       <header className="app-header">
         <p className="eyebrow">Github: arch-Seraph</p>
-        <h1 className="app-title">EvalEssay</h1>
+        <h1 className="app-title">ScoreCraft</h1>
         <p className="app-subtitle">
           Upload a handwritten or printed essay, verify the extracted text, and get a
           ML-predicted score alongside detailed LLM feedback and a downloadable PDF report.
